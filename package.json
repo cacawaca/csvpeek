@@ -1,0 +1,36 @@
+{
+  "name": "csvpeek",
+  "version": "0.1.0",
+  "description": "Profile a CSV before you analyse it or paste it into a prompt: types, missing values, ranges and the problems that break imports.",
+  "type": "module",
+  "bin": {
+    "csvpeek": "bin/csvpeek.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "csv",
+    "tsv",
+    "data-quality",
+    "profiling",
+    "llm",
+    "prompt",
+    "ai",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/csvpeek.git"
+  }
+}
